@@ -27,4 +27,4 @@ def show(n, a, b, c):
 
 
 # Original example from the lab task
-show("Ali", 60, 45, 90)
+show("Fahad", 60, 45, 90)
